@@ -1,13 +1,14 @@
 Welcome to the hello-word wiki!
 
-Titre 1 = 
+Titre niveau 1 = 
 ==========
-# Titre 1 #
+
+# Titre niveau 1 
 | Col1    | Col2    |
 |---------|---------|
 | Valeur1 | Valeur2 |
 
-
+## Titre niveau 2
 
 Titre 2 -
 ----------
