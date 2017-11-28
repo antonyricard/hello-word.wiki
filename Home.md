@@ -10,7 +10,8 @@ Retour a la ligne avec 2 espace en fin de ligne
 _italique avec__  
 __ souligner __  
     4 espace = code  
-Liste ordonner1. mon premier
+Liste ordonner
+1. mon premier
 2. mon deuxième
 
 
