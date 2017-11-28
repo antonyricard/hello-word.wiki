@@ -9,7 +9,7 @@ Retour a la ligne avec 2 espace en fin de ligne
 **Mettre en gras avec****  
 _italique avec__  
 __ souligner __  
-    code avec 4 espaces  
+    code avec 4 espaces avant après      
 1. mon premier
 2. mon deuxième
 
