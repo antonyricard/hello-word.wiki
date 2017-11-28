@@ -12,8 +12,8 @@ Titre 2 -
 Retour a la ligne avec 2 espace en fin de ligne  
 * Liste1 avec un *  
 **Mettre en gras avec****  
+__en gras__
 _italique avec__  
-__ souligner __  
     code avec 4 espaces avant après      
 1. mon premier
 2. mon deuxième
