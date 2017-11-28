@@ -4,13 +4,13 @@ Titre 1 =
 ==========
 Titre 2 -
 ----------
-
-* Liste1 avec un*
-** Mettre en gras avec **
-_italique_
-__souligner__
-    4 espace = code
-Liste ordonner
+Retour a la ligne avec 2 espace en fin de ligne  
+* Liste1 avec un*  
+** Mettre en gras avec **  
+_italique_  
+__souligner__  
+    4 espace = code  
+Liste ordonner  
 1. mon premier
 2. mon deuxième
 
