@@ -8,7 +8,7 @@ Retour a la ligne avec 2 espace en fin de ligne
 * Liste1 avec un*  
 **Mettre en gras avec**  
 _italique_  
-__souligner__  
+__ souligner __  
     4 espace = code  
 Liste ordonner  
 1. mon premier
