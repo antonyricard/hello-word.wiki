@@ -6,7 +6,7 @@ Titre 2 -
 ----------
 Retour a la ligne avec 2 espace en fin de ligne  
 * Liste1 avec un*  
-** Mettre en gras avec **  
+**Mettre en gras avec**  
 _italique_  
 __souligner__  
     4 espace = code  
