@@ -5,8 +5,8 @@ Titre 1 =
 Titre 2 -
 ----------
 Retour a la ligne avec 2 espace en fin de ligne  
-* Liste1 avec un*  
-**Mettre en gras avec**  
+* Liste1 avec un *  
+**Mettre en gras avec****  
 _italique_  
 __ souligner __  
     4 espace = code  
