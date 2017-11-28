@@ -9,8 +9,7 @@ Retour a la ligne avec 2 espace en fin de ligne
 **Mettre en gras avec****  
 _italique avec__  
 __ souligner __  
-    4 espace = code  
-Liste ordonner
+    code avec 4 espaces  
 1. mon premier
 2. mon deuxième
 
