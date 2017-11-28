@@ -5,7 +5,7 @@ Titre 1 =
 
 | Col1    | Col2    |
 |---------|---------|
-| Valeur1 |-Valeur2-|
+| Valeur1 | Valeur2 |
 
 
 Titre 2 -
