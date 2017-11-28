@@ -1,7 +1,17 @@
 Welcome to the hello-word wiki!
 
-#Titre 1
-##Titre 2
-###Titre 3
+Titre 1 = 
+==========
+Titre 2 -
+----------
 
-* test
+* Liste1 avec un*
+** Mettre en gras avec **
+_italique_
+__souligner__
+    4 espace = code
+Liste ordonner
+1. mon premier
+2. mon deuxième
+
+
