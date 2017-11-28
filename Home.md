@@ -3,6 +3,7 @@ Welcome to the hello-word wiki!
 Titre 1 = 
 ==========
 
+Tableau avec separateur colonne | et ligne -
 | Col1    | Col2    |
 |---------|---------|
 | Valeur1 | Valeur2 |
