@@ -7,7 +7,7 @@ Titre 2 -
 Retour a la ligne avec 2 espace en fin de ligne  
 * Liste1 avec un *  
 **Mettre en gras avec****  
-_italique_  
+_italique avec__  
 __ souligner __  
     4 espace = code  
 Liste ordonner  
