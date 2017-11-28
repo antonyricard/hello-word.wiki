@@ -2,6 +2,12 @@ Welcome to the hello-word wiki!
 
 Titre 1 = 
 ==========
+
+| Col1    | Col2    |
+|---------|---------|
+| Valeur1 |-Valeur2-|
+
+
 Titre 2 -
 ----------
 Retour a la ligne avec 2 espace en fin de ligne  
